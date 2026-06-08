@@ -890,7 +890,14 @@ window.addEventListener('resize', handleOrientationChangeForPacVideo);
       return;
     }
 
-    // ...resto de la función para otras categorías...
+    // Para categorías que no son PAC: renderizar texto o HTML de DESCRIPCION_LARGA
+    descEl.style.whiteSpace = 'normal';
+    const hasHtmlTags = /<[a-z][\s\S]*>/i.test(value);
+    if (hasHtmlTags) {
+      descEl.innerHTML = value;
+    } else {
+      descEl.innerHTML = value.replace(/\n/g, '<br>');
+    }
   }
   window.renderDescriptionContent = renderDescriptionContent;
   function openModal(item) {

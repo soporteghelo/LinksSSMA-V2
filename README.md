@@ -1,5 +1,7 @@
 # LINKSSMA V2
 
+Aquí el backend y fronted está almacenado en Appscrit
+
 ## Descripción
 LINKSSMA V2 es una aplicación web desarrollada en Google Apps Script y HTML/JavaScript que permite visualizar, buscar y navegar documentos, comunicados y capacitaciones de manera centralizada y visualmente atractiva. Incluye funcionalidades como:
 
